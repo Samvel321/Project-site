@@ -1,0 +1,48 @@
+.product-grid {
+  font-family: 'Open Sans', sans-serif;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 10px;
+}
+
+.product-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.product-card img {
+  max-width: 100%;
+  height: 170px;
+}
+
+.product-card h3 {
+  margin-top: 10px;
+}
+
+.product-card .price {
+  font-weight: bold;
+}
+
+.product-card .description {
+  margin-top: 10px;
+}
+
+.product-card .add-to-cart {
+  margin-top: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.product-card .add-to-cart:hover {
+  background-color: #0056b3;
+}
+h2{
+  font-family: 'Open Sans', sans-serif;
+}

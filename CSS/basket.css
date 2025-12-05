@@ -1,0 +1,106 @@
+html {
+    display: table;
+    margin: auto;
+    max-width: 1050px;
+    min-width: 500px;
+}
+body{
+    width: 1050px;
+    font-family: 'Open Sans', sans-serif;
+    max-width: 1050px;
+    min-width: 500px;
+}
+.cart-item{
+    width: 350px;	
+    height: 380px; /* Размеры */
+    outline: 2px solid #000; /* Чёрная рамка */
+    border: 3px solid #fff; /* Белая рамка */
+    border-radius: 10px; /* Радиус скругления */
+    margin-top: 50px;
+    font-family: 'Open Sans', sans-serif;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    display: inline-block; /* Размещение товаров в ряд */
+    width: 250px; /* Ширина товара */
+    margin: 10px; /* Отступы между товарами */
+    vertical-align: top; /* Выравнивание товаров по верхнему краю */
+    border-bottom: 1px solid #ccc; /* Добавление разделителя между товарами */
+    padding-bottom: 10px; /* Добавление отступа между товарами */
+    margin-bottom: 20px; /* Добавление отступа снизу для красоты */
+}
+.cart-item img {
+    max-width: 100%;
+    height: 170px;
+  }
+  .cart-item button {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .cart-summary {
+    text-align: center;
+    margin-top: 20px;
+    background-color: #666666;
+    padding-bottom: 50px;
+}
+
+.cart-summary p {
+    margin-bottom: 10px;
+    float: left;
+    color: white;
+}
+
+.cart-summary button {
+    outline: 2px solid #000;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    float: right;
+}
+
+.cart-summary button:hover {
+    background-color: #007bff;
+    color: white;
+}
+@media (min-width: 800px) {
+    html {
+        display: table;
+        margin: auto;
+        max-width: 1050px;
+        min-width: 500px;
+    }
+    body {
+        width: 1050px;
+        max-width: 1050px;
+        min-width: 500px;
+    }
+    .cart-item {
+        width: 350px;
+        height: 380px;
+        margin-top: 50px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+        display: inline-block;
+        width: 250px;
+        margin: 10px;
+        vertical-align: top;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+    .cart-summary {
+        padding-bottom: 50px;
+    }
+}

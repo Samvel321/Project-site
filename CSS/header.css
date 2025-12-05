@@ -1,0 +1,218 @@
+html {
+    display: table;
+    margin: auto;
+    max-width: 1050px;
+    min-width: 500px;
+}
+body{
+    font-family: 'Open Sans', sans-serif;
+    max-width: 1050px;
+    min-width: 500px;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+.logo{
+    width: 100px;
+    height: 70px;
+    cursor: pointer;
+}
+.basket{
+    width: 50px;
+    height: 50px;
+    float: right;
+    margin-top: 10px;
+    cursor: pointer;
+}
+header{
+    height: 100px;
+    position: relative;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+}
+.basket_kol{
+    font-family: 'Open Sans', sans-serif;
+    float: right;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.catalog-button {
+    position: absolute;
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    overflow: hidden;
+    margin-left: 10px;
+    margin-top: 18px;
+}
+.entrance-button{
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    overflow: hidden;
+    margin-top: 18px;
+    float: right;
+}
+.modal-button{
+    padding: 5px 10px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    overflow: hidden;
+    margin-top: 10px;
+}
+.catalog-button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300%;
+    height: 300%;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transition: all 0.5s;
+    transform: translate(-50%, -50%);
+    z-index: 0;
+}
+
+.catalog-button:hover::before {
+    width: 0;
+    height: 0;
+}
+
+.catalog-button span {
+    position: relative;
+    z-index: 1; 
+}
+
+/* Стили для модального окна */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #000;
+    text-decoration: none;
+}
+
+/* Контент модального окна */
+.modal-content1 {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.3s;
+}
+.modal-content {
+    color: #000;
+    text-decoration: none;
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 90%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.3s;
+}
+
+/* Кнопка закрытия модального окна */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Стили для заголовка */
+.modal-content1 h2 {
+    margin-top: 0;
+    font-size: 24px;
+    text-align: center;
+}
+
+/* Стили для ввода */
+.modal-content1 input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Стили для кнопок */
+.modal-button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.modal-button:hover {
+    background-color: #007bff;
+}
+
+.modal-button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    color: #666;
+}
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Стили для чекбокса */
+.modal-content1 .checkbox-container {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.modal-content1 .checkbox-container input {
+    width: auto;
+    margin-right: 10px;
+}
